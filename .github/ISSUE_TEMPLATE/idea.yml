@@ -1,0 +1,8 @@
+name: Idea
+description: A theme, an icon, a show, or something EchoThemes should do
+labels: [idea]
+body:
+  - type: textarea
+    id: idea
+    attributes: {label: The idea, description: "What should it look like or do, and when would you use it?"}
+    validations: {required: true}
