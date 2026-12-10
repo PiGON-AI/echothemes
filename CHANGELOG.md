@@ -2,7 +2,7 @@
 
 Every change, in plain language.
 
-## 0.13.3 (preview)
+## 0.13.4 (preview)
 
 > **Milo says:** Hello Code Peeps! I got you a whole wardrobe. Seven color themes, my hand-drawn file icons that hop and spark, folders wearing your own logo, a tiny show in your status bar, and a Visual ASMR drawer, with videos and music I picked for you, for when your eyes need a rest. Everything is in the EchoThemes menu at the bottom. Go on, dress up your editor.
 
