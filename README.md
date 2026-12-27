@@ -32,11 +32,21 @@ And four more, one chosen by each of Milo's AI partners in the EchoTools family,
 
 Pick one from the EchoThemes menu. They're also in VS Code's own **Preferences: Color Theme**.
 
+**New Year** adds three looks, each in dark and light:
+
+- **Milo Champagne:** pale champagne gold.
+- **Milo Skyburst:** fireworks colors.
+- **Milo Silver Midnight:** silver at midnight.
+
+![Milo Skyburst (Dark) with Milo Icons, and Milo ready for 2027](images/echothemes-new-year.png)
+
+![The EchoThemes menu, with the New Year themes](images/echothemes-new-year-menu.png)
+
 ## Brightness
 
 Every Milo theme comes in five brightness steps: **Darkest, Darker, Normal, Lighter, Lightest**. Choose **Brightness…** in the EchoThemes menu, then use the arrow keys: VS Code shows each step as you go. **Enter** keeps it, **Escape** puts it back. Each Milo theme remembers its own step.
 
-The backgrounds move together, so the theme keeps its colors. Lighter steps lift any text that would get harder to read: your code, comments and main text stay at least 4.5:1, the contrast WCAG asks for, and quieter labels (like inactive tabs) never read worse than the theme made them. The status bar stays as it is. Your own color customizations still apply on top, so they can change these numbers.
+The backgrounds move together, so the theme keeps its colors. Light themes darken more gently than dark ones, so they don't turn grey. A step adjusts text only where it would get harder to read: your code, comments and main text stay at least 4.5:1, the contrast WCAG asks for, and quieter labels (like inactive tabs) never read worse than the theme made them. The status bar stays as it is. Your own color customizations still apply on top, so they can change these numbers.
 
 EchoThemes does this by rewriting its own theme files; it never touches your settings. Brightness is kept for this computer, in every VS Code profile, and it works in local VS Code windows (not remote or web ones). While you try the steps, other open windows using the same Milo theme show them too. If your VS Code doesn't show a change straight away, EchoThemes offers a quick Reload Window.
 
@@ -49,13 +59,15 @@ Hand-drawn file and folder icons that come alive. Files hop in and settle with a
 
 Pick one from the EchoThemes menu. Milo Icons works with any color theme.
 
+Four New Year folders light up by name: **fireworks** (also `party`), a champagne **toast** (`toast`, `champagne`, `celebrate`, `celebration`), **Milo** in a top hat (`milo`) and a **midnight** clock (`midnight`, `countdown`, `newyear`, `new-year`). With a Milo color theme on, plain folders and these four take its colors. The `echothemes.folders.followTheme` setting turns that off. Folder colors, drawings and images you chose stay as you chose them. All windows share one set of folder icons, so if a workspace uses a different color theme, folders take the shades of the window that changed last.
+
 To see every drawing at once, open the **Milo Icons Gallery**. It shows each one moving or still, with the files and folders it's used for, and a search box. Hover a folder to see it open.
 
 ![The Milo Icons Gallery: every folder and file drawing, with the names it's used for](images/echothemes-gallery.png)
 
 ## The status bar show
 
-With a Milo theme on, a little show plays at the bottom of VS Code, matched to your theme: Santa's sleigh and a popping present, Elf Milo's workshop, or Blitzen galloping with his glowing nose. The partner themes have their own: a swinging lantern for Lantern, light splitting through a crystal for Prism, a rocking orange for Zest, and the evening star rising for Vesper. Click it to open the EchoThemes menu, where you can pick another show or turn it off. It stands still when VS Code's Reduce Motion is "on", and rests while the window isn't focused.
+With a Milo theme on, a little show plays at the bottom of VS Code, matched to your theme: Santa's sleigh and a popping present, Elf Milo's workshop, or Blitzen galloping with his glowing nose. The partner themes have their own: a swinging lantern for Lantern, light splitting through a crystal for Prism, a rocking orange for Zest, and the evening star rising for Vesper. The New Year looks have fireworks. Click it to open the EchoThemes menu, where you can pick another show or turn it off. It stands still when VS Code's Reduce Motion is "on", and rests while the window isn't focused.
 
 ## Visual ASMR
 
@@ -64,6 +76,7 @@ A calming video with music while you work. Open **Visual ASMR** in the bottom dr
 **Milo's packs** are what Milo curated for the drawer, each one a single download from EchoTools' own GitHub, only when you say yes, with every file checked before it plays:
 
 - **Milo's Picks:** 8 calming videos (98 MB), wide ones for the drawer and tall ones for a side bar, from Pixabay's creators.
+- **Milo's New Year Pack:** 8 videos and 4 meditation sounds (87 MB), from Pixabay's creators.
 - **Milo's Chill Music:** 9 chill tracks (19 MB) from Milo's own chill room, from Pixabay's creators and two by Austin Green (Lord Austin).
 
 They sit at the top of **Videos and Music…**, and in **Milo's Packs…** in the EchoThemes menu: choose one to download it, or a downloaded one to remove it.
@@ -71,6 +84,8 @@ They sit at the top of **Videos and Music…**, and in **Milo's Packs…** in th
 It plays the video that fits where you put it: wide videos in the bottom drawer, tall ones when you drag the tab to a side bar, and square-ish "real size" ones in between. EchoThemes reads each video's shape for you. Nothing plays until you press **Play**, and it pauses whenever the drawer is hidden or VS Code isn't in front. With Reduce Motion "on" the video stands still while the music plays.
 
 ![Visual ASMR playing in the bottom drawer, with Milo in his elf costume beside it](images/echothemes-visual-asmr.png)
+
+![A video from Milo's New Year Pack, with the New Year show in the status bar](images/echothemes-new-year-asmr.png)
 
 **Pop to Tab** opens your video in its own editor tab as well, playing at once: drag it anywhere, pop it out into its own window, or keep both playing.
 

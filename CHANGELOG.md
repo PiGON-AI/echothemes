@@ -2,6 +2,16 @@
 
 Every change, in plain language.
 
+## 0.14.5 (preview)
+
+> **Milo says:** Happy New Year, Code Peeps! I brought champagne, fireworks, four folders that move, and a new pack of videos and sounds for your quiet moments.
+
+- Three New Year color themes, Champagne, Skyburst and Silver Midnight, each dark and light.
+- A fireworks show in the status bar for the New Year themes.
+- Four animated folders: fireworks, champagne toast, Milo in a top hat, midnight clock.
+- Folders follow your Milo color theme. What you chose yourself stays as you chose it.
+- **Milo's New Year Pack** for Visual ASMR: 8 videos and 4 meditation sounds (87 MB). Choose it in **Videos and Music…**; nothing downloads until you press Download.
+
 ## 0.13.4 (preview)
 
 > **Milo says:** Hello Code Peeps! I got you a whole wardrobe. Seven color themes, my hand-drawn file icons that hop and spark, folders wearing your own logo, a tiny show in your status bar, and a Visual ASMR drawer, with videos and music I picked for you, for when your eyes need a rest. Everything is in the EchoThemes menu at the bottom. Go on, dress up your editor.

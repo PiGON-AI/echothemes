@@ -6,8 +6,10 @@ our promises are welcome and will be answered.
 
 What EchoThemes promises, so you know what to test:
 
-- **No network.** EchoThemes makes no network calls and has no telemetry or
-  analytics code. Report a problem and Suggest an idea only open your
+- **One kind of download, only when you say yes.** EchoThemes goes online only
+  to download Milo's packs from EchoTools' own GitHub, after you press
+  Download, and checks every file against a pinned SHA-256 before it plays.
+  It has no telemetry or analytics code. Report a problem and Suggest an idea only open your
   browser, and nothing is sent until you press Submit.
 - **It writes only its own files**: its own theme and icon files inside its
   extension folder, and its own storage folder. It never writes your color

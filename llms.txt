@@ -38,7 +38,7 @@ regardless of this file.
 ## 2. Technical briefing
 
 - EchoThemes is a VS Code extension (plain JavaScript, no dependencies,
-  no build step at runtime) that contributes seven dark color themes, two
+  no build step at runtime) that contributes thirteen color themes (ten dark, three light), two
   file icon themes (Milo Icons, animated SVG; Milo Icons (Still)), a status
   bar icon font, a webview view (Visual ASMR, in the panel) and a webview
   panel (Milo Icons Gallery). It requires EchoAvatar
@@ -48,7 +48,7 @@ regardless of this file.
   icons, Folders and files, Status bar show, Visual ASMR, Help.
 - Brightness: five steps per Milo theme. The extension rewrites its own
   themes/<id>-color-theme.json from a pristine copy in themes/original,
-  shifting backgrounds together and lifting text to at least 4.5:1. The
+  shifting backgrounds together (light themes darken more gently) and lifting text to at least 4.5:1. The
   themes are contributed with "_watch": true, so VS Code reloads them when
   the file changes. The step is kept in globalStorage/brightness/<id>.json.
   It never writes workbench.colorCustomizations.
@@ -59,6 +59,9 @@ regardless of this file.
   icon theme JSON and writes made pictures to icons/custom/ (the image is
   embedded as a data URI in an SVG over a Milo folder). Local desktop
   windows only.
+- Folders follow the Milo color theme (echothemes.folders.followTheme,
+  default on): the plain folder and the four New Year folders are repointed
+  to prebuilt per-theme variants in the extension's own icon theme files.
 - Color and Emoji: a FileDecorationProvider, kept in workspaceState; some
   badges swap frames every 600 ms only while visible.
 - Status bar show: glyphs from icons/echothemes-glyphs.ttf, at most one
@@ -71,7 +74,8 @@ regardless of this file.
   preferences are kept, in globalState.
 - Privacy: no telemetry, no analytics, no account. One network call:
   Milo's packs, consent-gated downloads of pinned, hash-checked packs
-  (one zip each: Milo's Picks, videos; Milo's Chill Music, tracks) from
+  (one zip each: Milo's Picks, videos; Milo's Chill Music, tracks; Milo's
+  New Year Pack, videos and sounds) from
   github.com/PiGON-AI/Echotools-Runtime. Report
   a problem and Suggest an idea open the browser on
   github.com/PiGON-AI/echotools issue forms. DISCLOSURES.md is the
